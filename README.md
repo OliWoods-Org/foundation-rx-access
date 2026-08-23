@@ -6,7 +6,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg" alt="License"></a>
   <img src="https://img.shields.io/badge/cost-Free_Forever-green" alt="Free">
-  <img src="https://img.shields.io/badge/status-Active-brightgreen" alt="Active">
+  <img src="https://img.shields.io/badge/status-Prototype-yellow" alt="Prototype">
   <img src="https://img.shields.io/badge/programs-600%2B-f59e0b" alt="600+ Programs">
   <img src="https://img.shields.io/badge/average_savings-$6,000%2Fyr-10b981" alt="$6K Savings">
   <a href="https://mama.oliwoods.ai"><img src="https://img.shields.io/badge/Built_with-MAMA-8b5cf6" alt="Built with MAMA"></a>
@@ -14,6 +14,17 @@
 </p>
 
 ---
+
+---
+
+## Status / Honesty
+
+This repository is a **prototype library** under the Mama Foundation (Scheme C). It is **not** production clinical software, **not** HIPAA certified, and **not** cleared for care delivery.
+
+- Maturity: **Prototype**
+- Portal path: [https://mama.oliwoods.ai/foundation/rx-access](https://mama.oliwoods.ai/foundation/rx-access)
+- See [MAMA-MSTR#959](https://github.com/OliWoods-Org/MAMA-MSTR/issues/959)
+
 
 > **1 in 4 Americans reports not taking their medications as prescribed because they can't afford them.** Pharmaceutical manufacturers run 600+ Patient Assistance Programs (PAPs) that provide brand-name medications free or at deep discounts to qualifying patients — but enrollment rates are below 10% because the programs are deliberately difficult to find, qualify for, and complete. The average eligible patient could save $6,000–$14,000 per year. **This library is the AI navigator that closes that gap: automated eligibility screening across 600+ programs, pre-filled application generation, renewal reminders, and appeals coaching.** We've turned a bureaucratic maze into a 15-minute process. For people who are already sick, that's the difference between taking their medication and rationing it.
 
